@@ -21,7 +21,13 @@ This plugin provides themes for napari, which can be selected in the napari sett
 
 A warm and cozy theme with brownish colors, intended to introduce a gray canvas for different visualizations.
 
-![ndev-cozy theme](https://raw.githubusercontent.com/ndev-kit/ndev-themes/main/resources/ndev-cozy.png)
+![napari's theme sample in ndev-cozy, with an image, labels and points in 3D](https://raw.githubusercontent.com/ndev-kit/ndev-themes/main/resources/ndev-cozy.png)
+
+Text and icons meet the WCAG 2.1 AA contrast limits for the color pairs in napari's [theme sample], shown here on the right. To open the same view with [uv]:
+
+```bash
+uv run https://raw.githubusercontent.com/ndev-kit/ndev-themes/main/resources/theme_sample.py
+```
 
 ## Installation
 
@@ -74,3 +80,5 @@ If you encounter any problems, please [file an issue] along with a detailed desc
 [napari]: https://github.com/napari/napari
 [pip]: https://pypi.org/project/pip/
 [PyPI]: https://pypi.org/
+[theme sample]: https://napari.org/stable/gallery/theme_sample.html
+[uv]: https://docs.astral.sh/uv/
