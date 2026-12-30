@@ -13,12 +13,12 @@ contributions:
     colors:
       canvas: '#474747'       # canvas color
       console: '#272b32'      # console background
-      text: '#cdd8ce'         # text
+      text: '#e6ede6'         # text
       background: '#292423'   # background of GUI and Widgets
       foreground: '#4a3c38' # layer controls background / layer name background
       primary: '#695551'      # widgets in widgets
       secondary: '#8a764d'    # used for things like slider grab handle
-      highlight: '#77597a'    # hover of widgets color, background of sliders
-      icon: '#CAAB6D'         # button icons
+      highlight: '#6b506e'    # hover of widgets color, background of sliders
+      icon: '#d9bc80'         # button icons
       warning: '#edb492'      # warnings
-      current: '#826685'      # Active layer (normally blue)
+      current: '#7a5f7d'      # Active layer (normally blue)
